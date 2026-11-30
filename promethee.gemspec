@@ -26,6 +26,7 @@ Gem::Specification.new do |s|
   s.add_dependency 'font-awesome-sass'
   s.add_dependency 'summernote-rails'
   s.add_dependency 'deep_merge_existing_keys'
+  s.add_dependency 'cgi'
 
   s.add_development_dependency 'byebug'
 end
