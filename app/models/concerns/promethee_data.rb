@@ -79,7 +79,7 @@ module PrometheeData
     searchable = ' '
     attributes.each do |key, value_object|
       if value_object['searchable']
-        clean_value = CGI.unescapeHTML(strip_tags(value_object['value']))
+        clean_value = CGI.unescapeHTML(strip_tags(value_object['value']).to_s)
         searchable += "#{clean_value} "
       end
       if value_object['type'] == 'array'
